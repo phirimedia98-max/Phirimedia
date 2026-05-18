@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phiri Media | Amplifying Your Brand</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <img src="logo.png" alt="Phiri Media" class="logo-img" />
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#" id="adminNavBtn" class="nav-cta">Admin Login</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Mobile nav backdrop -->
+  <div class="nav-backdrop" id="navBackdrop"></div>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-bg-overlay"></div>
+    <img
+      src="https://images.unsplash.com/photo-1588681664899-f142ff2dc9b1?w=1600&q=80"
+      alt="Professional printing press"
+      class="hero-bg-img"
+    />
+    <div class="hero-content">
+      <p class="hero-tag">Print · Design · Business Consulting</p>
+      <h1 class="hero-title">
+        We <em>Amplify</em><br/>
+        Brands That<br/>
+        <span class="c-red">Command</span><br/>
+        Attention.
+      </h1>
+      <p class="hero-desc">
+        From bold print work to business registration, B-BBEE, CSD, and tax compliance —
+        Phiri Media is your full-service growth partner.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">Explore Services</a>
+        <a href="#projects" class="btn btn-outline">View Our Work</a>
+      </div>
+      <p class="hero-tagline">"Amplifying your brand"</p>
+    </div>
+    <div class="hero-marquee-wrap">
+      <div class="hero-marquee">
+        <span>PRINTING</span><span class="sep">·</span>
+        <span>BRANDING</span><span class="sep">·</span>
+        <span>GRAPHIC DESIGN</span><span class="sep">·</span>
+        <span>BUSINESS REGISTRATION</span><span class="sep">·</span>
+        <span>CSD</span><span class="sep">·</span>
+        <span>B-BBEE</span><span class="sep">·</span>
+        <span>TAX COMPLIANCE</span><span class="sep">·</span>
+        <span>CONSULTING</span><span class="sep">·</span>
+        <span>PRINTING</span><span class="sep">·</span>
+        <span>BRANDING</span><span class="sep">·</span>
+        <span>GRAPHIC DESIGN</span><span class="sep">·</span>
+        <span>BUSINESS REGISTRATION</span><span class="sep">·</span>
+        <span>CSD</span><span class="sep">·</span>
+        <span>B-BBEE</span><span class="sep">·</span>
+        <span>TAX COMPLIANCE</span><span class="sep">·</span>
+        <span>CONSULTING</span><span class="sep">·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Our <em>Services</em></h2>
+        <p class="section-intro">Explore our range of services designed to support and grow your business — from bold print and design to full business compliance and registration.</p>
+      </div>
+      <div class="services-grid">
+
+        <!-- 1 -->
+        <div class="service-card reveal" data-accent="red">
+          <div class="service-icon-wrap red">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="14" width="32" height="22" rx="3" stroke="currentColor" stroke-width="2.2"/><rect x="14" y="8" width="20" height="10" rx="1.5" stroke="currentColor" stroke-width="2.2"/><rect x="14" y="30" width="20" height="10" rx="1.5" stroke="currentColor" stroke-width="2.2"/><circle cx="36" cy="22" r="2.5" fill="currentColor"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Printing Services</h3>
+            <p>Business cards, brochures, flyers, banners, pull-up banners, letterheads, and large-format printing produced to the highest standard.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="service-card reveal" data-accent="teal">
+          <div class="service-icon-wrap teal">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="18" r="8" stroke="currentColor" stroke-width="2.2"/><path d="M8 42c0-8.837 7.163-14 16-14s16 5.163 16 14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Graphic Design</h3>
+            <p>Custom brand identities, logos, social media graphics, and marketing materials crafted to make your business unforgettable.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="service-card reveal featured" data-accent="orange">
+          <div class="featured-badge">Most Popular</div>
+          <div class="service-icon-wrap orange">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M12 16h24M12 24h16M12 32h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><rect x="8" y="8" width="32" height="32" rx="3" stroke="currentColor" stroke-width="2.2"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Business Registration</h3>
+            <p>Full CIPC company registration from start to finish — we handle all paperwork so you can focus on growing your business.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="service-card reveal" data-accent="teal">
+          <div class="service-icon-wrap teal">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 8l3 9h9l-7.5 5.5 3 9L24 26l-7.5 5.5 3-9L12 17h9l3-9z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>CSD Registration</h3>
+            <p>Get your business onto the Central Supplier Database — become government procurement-ready with full profile setup and maintenance.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="service-card reveal" data-accent="red">
+          <div class="service-icon-wrap red">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 36l10-12 8 6 6-10 8 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="8" width="32" height="32" rx="2" stroke="currentColor" stroke-width="2.2"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>B-BBEE Compliance</h3>
+            <p>Broad-Based Black Economic Empowerment certification to unlock government tenders and corporate contracts across South Africa.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="service-card reveal" data-accent="orange">
+          <div class="service-icon-wrap orange">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M16 20h16M16 28h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M10 12h28a2 2 0 012 2v22a2 2 0 01-2 2H10a2 2 0 01-2-2V14a2 2 0 012-2z" stroke="currentColor" stroke-width="2.2"/><path d="M16 12V9a2 2 0 012-2h12a2 2 0 012 2v3" stroke="currentColor" stroke-width="2.2"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Tax Compliance Status</h3>
+            <p>SARS Tax Clearance Certificates for Good Standing and Tender purposes — processed quickly, accurately, and stress-free.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="service-card reveal" data-accent="teal">
+          <div class="service-icon-wrap teal">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="3" stroke="currentColor" stroke-width="2.2"/><path d="M14 20h20M14 27h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M16 38l-2 4M32 38l2 4M13 42h22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Website Design</h3>
+            <p>Professional, modern websites that represent your business online — fast, mobile-friendly, and built to convert visitors into clients.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="service-card reveal" data-accent="red">
+          <div class="service-icon-wrap red">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="15" y="4" width="18" height="32" rx="4" stroke="currentColor" stroke-width="2.2"/><circle cx="24" cy="31" r="2.5" fill="currentColor"/><path d="M20 10h8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M10 44h28" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Mobile Apps</h3>
+            <p>Grow your business reach with a branded mobile app — keep your clients engaged and your brand in their pocket at all times.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="service-card reveal" data-accent="orange">
+          <div class="service-icon-wrap orange">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="5" stroke="currentColor" stroke-width="2.2"/><circle cx="8" cy="12" r="4" stroke="currentColor" stroke-width="2.2"/><circle cx="40" cy="12" r="4" stroke="currentColor" stroke-width="2.2"/><circle cx="8" cy="36" r="4" stroke="currentColor" stroke-width="2.2"/><circle cx="40" cy="36" r="4" stroke="currentColor" stroke-width="2.2"/><path d="M12 14l8 8M28 26l8 8M12 34l8-8M28 22l8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Social Media Automation</h3>
+            <p>We create and schedule daily branded content for your social media platforms — keeping your audience engaged without the daily hustle.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="service-card reveal" data-accent="teal">
+          <div class="service-icon-wrap teal">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/><polygon points="20,16 20,32 34,24" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" fill="none"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Intro Video Services</h3>
+            <p>Captivating, professionally produced intro videos that convey your brand message and make a powerful first impression on every visitor.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 11 -->
+        <div class="service-card reveal" data-accent="red">
+          <div class="service-icon-wrap red">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="14" width="26" height="20" rx="2" stroke="currentColor" stroke-width="2.2"/><path d="M32 20l10-6v20l-10-6V20z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="14" cy="24" r="3" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Livestreaming</h3>
+            <p>Full-service livestreaming with live chat and archiving — broadcast your events, product launches, or presentations to anyone, anywhere.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 12 -->
+        <div class="service-card reveal" data-accent="orange">
+          <div class="service-icon-wrap orange">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2.2"/><path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="16" r="3" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="32" r="3" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Interactive Plugins</h3>
+            <p>Custom website plugins designed to boost engagement, promote participation, and enhance your visitors' online experience.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 13 -->
+        <div class="service-card reveal" data-accent="teal">
+          <div class="service-icon-wrap teal">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/><path d="M24 6v4M24 38v4M6 24h4M38 24h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M16 16l2.5 2.5M29.5 29.5L32 32M32 16l-2.5 2.5M18.5 29.5L16 32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2.2"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>SEO</h3>
+            <p>Search Engine Optimisation that gets your business found — we influence how your pages appear in Google and other search results.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 14 -->
+        <div class="service-card reveal" data-accent="red">
+          <div class="service-icon-wrap red">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="8" width="36" height="28" rx="3" stroke="currentColor" stroke-width="2.2"/><path d="M16 36l-2 6M32 36l2 6M14 42h20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14 20h8v8h-8zM26 20h8M26 28h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Learning Management</h3>
+            <p>Ideal for businesses, schools, and corporate training — an LMS platform that enhances learning efficiency and tracks progress effectively.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 15 -->
+        <div class="service-card reveal" data-accent="orange">
+          <div class="service-icon-wrap orange">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="10" width="36" height="28" rx="3" stroke="currentColor" stroke-width="2.2"/><path d="M16 24h16M24 18v12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M6 32h36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>E-Commerce &amp; Store Setup</h3>
+            <p>Effortlessly set up your online store — we build user-friendly, secure e-commerce solutions that make selling online simple and effective.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 16 -->
+        <div class="service-card reveal" data-accent="teal">
+          <div class="service-icon-wrap teal">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="3" stroke="currentColor" stroke-width="2.2"/><path d="M16 18h16M16 25h16M16 32h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="34" cy="34" r="8" fill="var(--dark-2)" stroke="currentColor" stroke-width="2"/><path d="M31 34h6M34 31v6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Business Admin Tools</h3>
+            <p>Streamline your operations with tools for member management, event planning, content management, and business communication.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 17 -->
+        <div class="service-card reveal" data-accent="red">
+          <div class="service-icon-wrap red">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="8" width="28" height="34" rx="3" stroke="currentColor" stroke-width="2.2"/><path d="M16 18h16M16 25h16M16 32h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Custom Logo Design</h3>
+            <p>Get a smart, professionally designed logo that captures your brand identity and makes your business instantly recognisable.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 18 -->
+        <div class="service-card reveal" data-accent="orange">
+          <div class="service-icon-wrap orange">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6L6 18v24h12V30h12v12h12V18L24 6z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>VAT &amp; Tax Registration</h3>
+            <p>We register your business for VAT, income tax, PAYE, and other SARS obligations — fully compliant and ready to trade from day one.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- 19 -->
+        <div class="service-card reveal" data-accent="teal">
+          <div class="service-icon-wrap teal">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="13" height="13" rx="2" stroke="currentColor" stroke-width="2.2"/><rect x="27" y="8" width="13" height="13" rx="2" stroke="currentColor" stroke-width="2.2"/><rect x="8" y="27" width="13" height="13" rx="2" stroke="currentColor" stroke-width="2.2"/><rect x="27" y="27" width="13" height="13" rx="2" stroke="currentColor" stroke-width="2.2"/></svg>
+          </div>
+          <div class="service-card-body">
+            <h3>Banners &amp; Signage</h3>
+            <p>Eye-catching pull-up banners, outdoor signage, vehicle branding, and exhibition displays that get your business noticed everywhere.</p>
+            <a href="#contact" class="service-link">Learn more <span>→</span></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRINT SHOWCASE ===== -->
+  <section class="craft-section print-section">
+    <div class="craft-img-col">
+      <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=900&q=80" alt="Commercial printing press in action" class="craft-img" />
+      <div class="craft-img-overlay"></div>
+      <div class="craft-img-badge">
+        <span class="craft-badge-num c-red">01</span>
+        <span class="craft-badge-label">What We Print</span>
+      </div>
+    </div>
+    <div class="craft-content-col">
+      <span class="section-tag">Print Excellence</span>
+      <h2 class="section-title">Ink That <em>Speaks</em><br/>For Your Brand.</h2>
+      <p>Every great brand starts with great print. We produce materials that don't just look good — they feel premium, communicate professionalism, and leave a lasting impression in every hand they reach.</p>
+      <div class="craft-items">
+        <div class="craft-item reveal">
+          <div class="craft-icon red">
+            <svg viewBox="0 0 32 32" fill="none"><rect x="4" y="8" width="24" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 12h16M8 16h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <strong>Business Cards &amp; Stationery</strong>
+            <p>Premium cards, letterheads, envelopes, and compliment slips that make every first impression count.</p>
+          </div>
+        </div>
+        <div class="craft-item reveal">
+          <div class="craft-icon red">
+            <svg viewBox="0 0 32 32" fill="none"><rect x="3" y="4" width="26" height="24" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 10h16M8 15h16M8 20h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <strong>Brochures &amp; Catalogues</strong>
+            <p>Fold-out brochures, A4/A5 catalogues, and flyers designed to sell your products and services.</p>
+          </div>
+        </div>
+        <div class="craft-item reveal">
+          <div class="craft-icon red">
+            <svg viewBox="0 0 32 32" fill="none"><rect x="2" y="6" width="28" height="20" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 13h16M8 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M16 26v4M10 30h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <strong>Pull-up Banners &amp; Signage</strong>
+            <p>High-impact pull-up banners, outdoor signage, and large-format prints for events and storefronts.</p>
+          </div>
+        </div>
+        <div class="craft-item reveal">
+          <div class="craft-icon red">
+            <svg viewBox="0 0 32 32" fill="none"><rect x="6" y="10" width="20" height="14" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="10" y="6" width="12" height="6" rx="1" stroke="currentColor" stroke-width="1.8"/><rect x="10" y="20" width="12" height="6" rx="1" stroke="currentColor" stroke-width="1.8"/><circle cx="22" cy="15" r="1.5" fill="currentColor"/></svg>
+          </div>
+          <div>
+            <strong>Large Format &amp; Vehicle Branding</strong>
+            <p>Vehicle wraps, wall graphics, exhibition backdrops, and floor stickers at any size.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DESIGN SHOWCASE ===== -->
+  <section class="craft-section design-section">
+    <div class="craft-content-col">
+      <span class="section-tag">Design Craft</span>
+      <h2 class="section-title">Design That <em>Amplifies</em><br/>Every Brand.</h2>
+      <p>We don't just make things look pretty. Every design decision we make is strategic — built to communicate your brand's personality, attract the right clients, and stand out from the competition.</p>
+      <div class="craft-items">
+        <div class="craft-item reveal">
+          <div class="craft-icon teal">
+            <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="14" r="6" stroke="currentColor" stroke-width="1.8"/><path d="M6 28c0-5.523 4.477-8 10-8s10 2.477 10 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <strong>Logo &amp; Brand Identity</strong>
+            <p>Distinctive logos and full brand identity systems — colours, fonts, and guidelines that keep your brand consistent everywhere.</p>
+          </div>
+        </div>
+        <div class="craft-item reveal">
+          <div class="craft-icon teal">
+            <svg viewBox="0 0 32 32" fill="none"><rect x="3" y="3" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="18" y="3" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="18" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/><rect x="18" y="18" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <div>
+            <strong>Social Media &amp; Digital Design</strong>
+            <p>Scroll-stopping social media graphics, email templates, and digital assets tailored for every platform.</p>
+          </div>
+        </div>
+        <div class="craft-item reveal">
+          <div class="craft-icon teal">
+            <svg viewBox="0 0 32 32" fill="none"><rect x="4" y="6" width="24" height="20" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M10 12h12M10 17h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="10" cy="10" r="2" fill="currentColor" opacity=".4"/></svg>
+          </div>
+          <div>
+            <strong>Marketing &amp; Advertising Materials</strong>
+            <p>Posters, flyers, magazine ads, billboard artwork, and promotional materials that drive action.</p>
+          </div>
+        </div>
+        <div class="craft-item reveal">
+          <div class="craft-icon teal">
+            <svg viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" rx="12" stroke="currentColor" stroke-width="1.8"/><path d="M11 16l4 4 6-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <strong>Packaging Design</strong>
+            <p>Product packaging, labels, and box designs that make your product irresistible on any shelf.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="craft-img-col">
+      <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=900&q=80" alt="Graphic designer at work on brand identity" class="craft-img" />
+      <div class="craft-img-overlay"></div>
+      <div class="craft-img-badge right">
+        <span class="craft-badge-num c-teal">02</span>
+        <span class="craft-badge-label">What We Design</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-band">
+    <div class="container stats-grid">
+      <div class="stat-item reveal">
+        <span class="stat-num c-red" data-target="350">0</span><span class="stat-suf c-red">+</span>
+        <p>Projects Completed</p>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num c-teal" data-target="200">0</span><span class="stat-suf c-teal">+</span>
+        <p>Happy Clients</p>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num c-orange" data-target="8">0</span>
+        <p>Years of Excellence</p>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-num c-red" data-target="98">0</span><span class="stat-suf c-red">%</span>
+        <p>Client Satisfaction</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Latest <em>Projects</em></h2>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- populated by JS -->
+      </div>
+      <div class="no-projects-msg" id="noProjectsMsg" style="display:none;">
+        <p>No projects yet. <a href="#" id="adminLinkFromProjects">Admin login</a> to upload your first project.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <div class="container about-inner">
+      <div class="about-visual reveal">
+        <div class="about-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&q=80"
+            alt="Creative workspace"
+            class="about-main-img"
+          />
+          <div class="about-badge">
+            <img src="logo.png" alt="Phiri Media" />
+          </div>
+          <div class="about-float-card">
+            <span class="c-teal">8+</span>
+            <p>Years Amplifying Brands</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">Built on <em>Craft</em>,<br/>Driven by <em>Results</em>.</h2>
+        <p>Phiri Media was founded with one mission: to give South African businesses the tools, materials, and official standing they need to compete and win.</p>
+        <p>We combine creative excellence in print and design with end-to-end business compliance services — making us the only partner you need to launch, grow, and amplify your brand.</p>
+        <div class="about-pills">
+          <span class="pill red">Printing</span>
+          <span class="pill teal">Design</span>
+          <span class="pill orange">Consulting</span>
+          <span class="pill teal">B-BBEE</span>
+          <span class="pill red">CSD</span>
+          <span class="pill orange">Tax</span>
+        </div>
+        <a href="#contact" class="btn btn-primary">Work With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CREATIVE TEAM ===== -->
+  <section id="team" class="team">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">The People</span>
+        <h2 class="section-title">Creative <em>Team</em></h2>
+        <p class="section-intro">The passionate individuals behind Phiri Media — each one dedicated to amplifying your brand with skill, creativity, and purpose.</p>
+      </div>
+
+      <div class="team-grid" id="teamGrid">
+
+        <!-- Paul Phiri — hardcoded founder card -->
+        <div class="team-card reveal">
+          <div class="team-img-wrap">
+            <img src="paul-phiri.jpg" alt="Paul Phiri" class="team-photo" />
+            <div class="team-accent-bar red"></div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-name">Paul Phiri</h3>
+            <p class="team-role red">Media Director &amp; Founder</p>
+            <p class="team-bio">Visionary creative and entrepreneur with over 8 years of experience in print, design, and business consulting. Paul built Phiri Media from the ground up to amplify South African brands.</p>
+            <div class="team-tags">
+              <span class="pill red">Strategy</span>
+              <span class="pill teal">Design</span>
+              <span class="pill orange">Leadership</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic team members injected by JS here -->
+        <div id="dynamicTeamCards"></div>
+
+      </div>
+
+      <!-- Empty state shown when no extra members -->
+      <div class="team-empty" id="teamEmpty" style="display:none;">
+        <p>More team members coming soon.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <div class="container contact-inner">
+      <div class="contact-info reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <em>Talk</em>.</h2>
+        <p>Ready to start your next project or need help with compliance? Reach out — we respond within 24 hours.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="ci-icon red">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.46 12a19.79 19.79 0 01-3.07-8.67A2 2 0 012.38 1h3a2 2 0 012 1.72c.13 1 .37 1.97.73 2.9a2 2 0 01-.45 2.11L6.91 8.49a16 16 0 006.61 6.61l.76-.76a2 2 0 012.11-.45c.93.36 1.9.6 2.9.73A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div><strong>Phone</strong><span>+27 (0) 12 345 6789</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon teal">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div><strong>Email</strong><span>info@phirimedia.co.za</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon orange">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div><strong>Location</strong><span>Pretoria, Gauteng, South Africa</span></div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="cName">Full Name</label>
+          <input type="text" id="cName" placeholder="John Mokoena" required />
+        </div>
+        <div class="form-group">
+          <label for="cEmail">Email Address</label>
+          <input type="email" id="cEmail" placeholder="john@yourcompany.co.za" required />
+        </div>
+        <div class="form-group">
+          <label for="cService">Service Interested In</label>
+          <select id="cService">
+            <option value="">Select a service...</option>
+            <option>Printing Services</option>
+            <option>Graphic Design</option>
+            <option>Business Registration</option>
+            <option>CSD Registration</option>
+            <option>B-BBEE Compliance</option>
+            <option>Tax Compliance Status</option>
+            <option>Other / Multiple</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="cMsg">Message</label>
+          <textarea id="cMsg" rows="4" placeholder="Tell us about your project..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+        <p class="form-success" id="formSuccess">✓ Message sent! We'll be in touch shortly.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="logo.png" alt="Phiri Media" class="footer-logo" />
+          <p>Amplifying your brand across print,<br/>design, and business compliance.</p>
+          <div class="brand-dots">
+            <span class="bd red"></span>
+            <span class="bd teal"></span>
+            <span class="bd orange"></span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about">About Us</a>
+          <a href="#projects">Our Work</a>
+          <a href="#contact">Contact</a>
+          <a href="#" id="footerAdminLink">Admin</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">Printing</a>
+          <a href="#services">Graphic Design</a>
+          <a href="#services">Business Registration</a>
+          <a href="#services">B-BBEE &amp; Tax</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+27123456789">+27 (0) 12 345 6789</a>
+          <a href="mailto:info@phirimedia.co.za">info@phirimedia.co.za</a>
+          <span>Pretoria, Gauteng</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Phiri Media. All rights reserved. Proudly South African.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== ADMIN LOGIN MODAL ===== -->
+  <div class="modal-overlay" id="adminLoginModal">
+    <div class="modal">
+      <button class="modal-close" id="closeLoginModal">✕</button>
+      <div class="modal-logo"><img src="logo.png" alt="Phiri Media" /></div>
+      <h2 class="modal-title">Admin <em>Login</em></h2>
+      <p>Access the Phiri Media content dashboard.</p>
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="adminUser">Username</label>
+          <input type="text" id="adminUser" placeholder="admin" autocomplete="username" />
+        </div>
+        <div class="form-group">
+          <label for="adminPass">Password</label>
+          <input type="password" id="adminPass" placeholder="••••••••" autocomplete="current-password" />
+        </div>
+        <p class="login-error" id="loginError">Invalid credentials. Please try again.</p>
+        <button type="submit" class="btn btn-primary full-width">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== ADMIN DASHBOARD ===== -->
+  <div class="modal-overlay" id="adminDashboard">
+    <div class="modal modal-large">
+      <div class="dashboard-header">
+        <div class="dash-head-left">
+          <img src="logo.png" alt="" class="dash-logo" />
+          <h2 class="modal-title">Dashboard</h2>
+        </div>
+        <button class="btn btn-outline small" id="logoutBtn">Logout</button>
+      </div>
+      <div class="dashboard-tabs">
+        <button class="tab-btn active" data-tab="upload">Upload Project</button>
+        <button class="tab-btn" data-tab="manage">Manage Projects</button>
+        <button class="tab-btn" data-tab="team">Creative Team</button>
+      </div>
+
+      <div class="tab-content active" id="tab-upload">
+        <form id="uploadForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Project Title *</label>
+              <input type="text" id="projTitle" placeholder="e.g. Khumalo Attorneys Rebrand" />
+            </div>
+            <div class="form-group">
+              <label>Category</label>
+              <select id="projCategory">
+                <option>Printing</option>
+                <option>Graphic Design</option>
+                <option>Branding</option>
+                <option>Business Consulting</option>
+                <option>Signage</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Description</label>
+            <textarea id="projDesc" rows="3" placeholder="Brief description of the project..."></textarea>
+          </div>
+          <div class="form-group">
+            <label>Client Name</label>
+            <input type="text" id="projClient" placeholder="e.g. Khumalo &amp; Associates" />
+          </div>
+          <div class="form-group">
+            <label>Project Image</label>
+            <div class="file-drop-zone" id="fileDropZone">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M24 32V16M17 23l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 36a8 8 0 010-16h1.5a12 12 0 0123 0H34a8 8 0 010 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <p>Drag &amp; drop an image here, or <span>browse</span></p>
+              <small>PNG, JPG, WEBP — Max 5MB</small>
+              <input type="file" id="projImage" accept="image/*" />
+            </div>
+            <div class="image-preview-wrap" id="imagePreviewWrap" style="display:none">
+              <img id="imagePreview" src="" alt="Preview" />
+              <button type="button" class="remove-img" id="removeImg">✕ Remove</button>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Upload Project</button>
+          <p class="form-success" id="uploadSuccess">✓ Project uploaded successfully!</p>
+        </form>
+      </div>
+
+      <div class="tab-content" id="tab-manage">
+        <div id="manageList" class="manage-list"></div>
+      </div>
+
+      <!-- ── Team Tab ── -->
+      <div class="tab-content" id="tab-team">
+        <div class="team-admin-wrap">
+
+          <!-- Add member form -->
+          <div class="team-admin-form-block">
+            <h3 class="team-admin-subtitle">Add Team Member</h3>
+            <form id="teamMemberForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Full Name *</label>
+                  <input type="text" id="tmName" placeholder="e.g. Lerato Dlamini" />
+                </div>
+                <div class="form-group">
+                  <label>Job Title *</label>
+                  <input type="text" id="tmRole" placeholder="e.g. Senior Designer" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Short Bio</label>
+                <textarea id="tmBio" rows="3" placeholder="A short description about this team member..."></textarea>
+              </div>
+              <div class="form-group">
+                <label>Accent Colour</label>
+                <select id="tmAccent">
+                  <option value="red">Red</option>
+                  <option value="teal">Teal</option>
+                  <option value="orange">Orange</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Profile Photo</label>
+                <div class="file-drop-zone" id="tmDropZone">
+                  <svg viewBox="0 0 48 48" fill="none"><path d="M24 32V16M17 23l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 36a8 8 0 010-16h1.5a12 12 0 0123 0H34a8 8 0 010 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  <p>Drag &amp; drop photo here, or <span>browse</span></p>
+                  <small>PNG, JPG — Max 5MB</small>
+                  <input type="file" id="tmPhoto" accept="image/*" />
+                </div>
+                <div class="image-preview-wrap" id="tmPreviewWrap" style="display:none">
+                  <img id="tmPreview" src="" alt="Preview" />
+                  <button type="button" class="remove-img" id="tmRemoveImg">✕ Remove</button>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">Add to Team</button>
+              <p class="form-success" id="teamAddSuccess">✓ Team member added successfully!</p>
+            </form>
+          </div>
+
+          <!-- Existing members list -->
+          <div class="team-admin-list-block">
+            <h3 class="team-admin-subtitle">Current Members <span class="tm-note">(Paul Phiri is always pinned)</span></h3>
+            <div id="teamManageList" class="manage-list"></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="modal-overlay" id="lightbox">
+    <div class="modal modal-lightbox">
+      <button class="modal-close" id="closeLightbox">✕</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-info">
+        <span class="lb-cat" id="lbCategory"></span>
+        <h3 id="lbTitle"></h3>
+        <p id="lbDesc"></p>
+        <span class="lb-client" id="lbClient"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
